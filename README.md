@@ -35,6 +35,8 @@ In addition to `GrainBrain.ino` and `Resident.ino`, you will also need the one-t
 * `DS3231_Serial_Easy.ino` to initially set the date and time on your clock module 
 
 ## Other Notes
+For both projects, the included `pitches.h` file must be included in the same folder as the respective `.ino` file for the code to compile. 
+
 For a complete parts list for these two projects please visit Farmhack.org:
 
 * [Grainbrain](https://farmhack.org/tools/grainbrain)
@@ -43,7 +45,7 @@ For a complete parts list for these two projects please visit Farmhack.org:
 
 Both the Grainbrain and the Resident are modular projects.  One effective way to build them is to wire one peripheral (ie, sensors, clock module, data logger...) at a time and add the code function(s) for that peripheral so that both the electronics and the code can be run, de-bugged, and integrated into the sketch together, one module at a time.  This modular style makes debugging and troubleshooting much easier.  
 
-We have included `functionLibrary.ino`, a library of functions for arduinists who wish to build their own sketch up from the modular building blocks. Some are stand-alone and others call each other. Because of this, it is recommended that even if you only use a few, you import the entire library anyway. Please note that the functions are all void and return no new data. Instead, they are written to take parameters by reference and modify them inline.
+We have also included `functionLibrary.ino`, a library of functions for arduinists who wish to build their own sketch up from the modular building blocks. Some are stand-alone and others call each other. Because of this, it is recommended that even if you only use a few, you import the entire library anyway. Please note that the functions are all void and return no new data. Instead, they are written to take parameters by reference and modify them inline.
 
 ___
 *WARNING:  Please be careful with electricity.  Using long extension cords around greenhouses is a fire hazard.  Making electrical connections standing on wet ground is an electrocution risk.  Make sure extension cord junctions are wrapped in electrical tape and are inside metal or plastic cans to stay dry and safe and away from flammable material..  Check the connections and the wires for heat build up and replace them if they get hot.  Make sure the extension cords are grounded and properly sized for the load.  Make sure the breaker protecting the extension cords is working and adequately sized.  Do all work on wires with the power OFF.  If there is doubt, then get help.*
